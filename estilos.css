@@ -1,0 +1,62 @@
+/* 1. CONFIGURACIÓN DEL CUERPO (BODY) */
+body {
+    /* Centra todo el contenido de la página */
+    text-align: center;
+    /* Imagen de fondo que rellena la pantalla sin repetirse */
+    background-image: url('../images/fondo.jpg'); 
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, sans-serif; /* Puedes cambiarla por una de Google Fonts luego */
+}
+
+/* 2. EL TÍTULO PRINCIPAL (H1) */
+h1 {
+    /* Color de fondo gris con transparencia, texto blanco y borde lateral rojo */
+    background-color: rgba(128, 128, 128, 0.7); 
+    color: white;
+    padding: 15px;
+    border-left: 15px solid #ff4444; 
+    display: inline-block;
+    width: 90%;
+    max-width: 800px;
+    text-transform: lowercase; /* Para que coincida con "5 páginas con tonterias" */
+}
+
+/* 3. LAS IMÁGENES (IMG) */
+img {
+    /* Borde negro redondeado, sombreado y tamaño fijo de 300px */
+    border: 5px solid black;
+    border-radius: 20px;
+    box-shadow: 10px 10px 25px rgba(0, 0, 0, 0.7);
+    width: 600px; /* Ajustado para que se vea grande como en la muestra */
+    max-width: 100%;
+    height: auto;
+    margin: 20px 0;
+}
+
+/* 4. EL MENÚ DE NAVEGACIÓN (UL y LI) */
+ul {
+    /* Quitamos los puntos que acompañan a cada li */
+    list-style-type: none;
+    padding: 0;
+    margin-top: 30px;
+}
+
+li {
+    /* Hacemos que los elementos aparezcan en la misma línea */
+    display: inline;
+    margin: 0 2px;
+}
+
+/* Estilo para los enlaces dentro del menú */
+li a {
+    /* Borde que rodea cada elemento y quitamos el subrayado */
+    border: 1px solid #00008b;
+    padding: 5px 10px;
+    text-decoration: none;
+    background-color: rgba(255, 255, 255, 0.5); /* Fondo ligero para que se lea mejor */
+    color: #00008b;
+}
