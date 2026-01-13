@@ -1,0 +1,57 @@
+/* 1. CONFIGURACIÓN DEL CUERPO (BODY) */
+body {
+    text-align: center; /* Centra todo el contenido */
+    background-image: url('../images/fondo.jpg'); /* Busca la imagen en la carpeta images */
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}
+
+/* 2. EL TÍTULO PRINCIPAL (H1) */
+h1 {
+    background-color: rgba(128, 128, 128, 0.7); /* Gris con transparencia */
+    color: white;
+    padding: 15px;
+    border-left: 15px solid #ff4444; /* Borde rojo lateral */
+    display: inline-block;
+    width: 90%;
+    max-width: 800px;
+}
+
+/* 3. LAS IMÁGENES (IMG) */
+img {
+    border: 5px solid black;
+    border-radius: 20px;
+    box-shadow: 10px 10px 25px rgba(0, 0, 0, 0.7);
+    width: 600px; 
+    max-width: 100%;
+    height: auto;
+    margin: 20px 0;
+}
+
+/* 4. EL MENÚ DE NAVEGACIÓN (UL y LI) */
+ul {
+    list-style-type: none; /* Quita los puntos de la lista */
+    padding: 0;
+}
+
+li {
+    display: inline; /* Pone los enlaces en horizontal */
+    margin: 0 5px;
+}
+
+li a {
+    border: 1px solid #00008b;
+    padding: 5px 10px;
+    text-decoration: none;
+    background-color: rgba(255, 255, 255, 0.5);
+    color: #00008b;
+}
+
+li a:hover {
+    background-color: #00008b;
+    color: white;
+}
